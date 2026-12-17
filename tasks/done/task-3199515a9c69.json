@@ -1,0 +1,24 @@
+{
+  "id": "task-3199515a9c69",
+  "type": "collect_clipboard",
+  "params": {},
+  "created_at": "2026-12-17T08:54:32Z",
+  "status": "done",
+  "implant_id": null,
+  "result": {
+    "ok": true,
+    "chars": 25,
+    "exfil": [
+      {
+        "id": "exf-4dd0eb9921f9",
+        "type": "clipboard",
+        "ts": "2026-12-17T08:54:37Z",
+        "size": 25,
+        "content": "OTP 483920 - do not share",
+        "content_b64": null,
+        "meta": {}
+      }
+    ]
+  },
+  "completed_at": "2026-12-17T08:54:38Z"
+}
