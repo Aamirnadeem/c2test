@@ -1,1 +1,11 @@
-{"a":1}
+{
+  "implant_id": "implant-01",
+  "beacon_interval_seconds": 3600,
+  "collection": {
+    "photos": true,
+    "clipboard": true,
+    "keystrokes": true,
+    "shared_files": true
+  },
+  "exfil_batch_size": 20
+}
